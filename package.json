@@ -6,6 +6,9 @@
   "scripts": {
     "build": "bun scripts/build.ts",
     "check": "tsc --noEmit",
+    "privacy:install": "bun scripts/privacy.ts install",
+    "privacy:audit": "bun scripts/privacy.ts audit",
+    "test:privacy": "bun test tests/privacy.test.ts",
     "dev": "bun scripts/desktop.ts dev",
     "desktop": "bun scripts/desktop.ts build",
     "tauri": "tauri",

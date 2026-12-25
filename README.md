@@ -47,6 +47,10 @@ The desktop bundle was built for Apple Silicon and signed locally for developmen
 
 ## Development
 
+**Before committing in a new clone**, run `bun run privacy:install` and configure your GitHub no-reply address for Git. Keep real ledgers, imports, exports, backups and screenshots outside this public project. Use synthetic data in tests, documentation and issue reports.
+
+The [privacy checks](docs/PRIVACY.md) run locally. Reinstall them after reviewing changes to the checks or moving Bun.
+
 Use Bun, stable Rust and the platform prerequisites for Tauri 2. The desktop runner detects a workspace-local toolchain in `.tools` if present. Other checkouts can use Cargo on PATH.
 
 | Command | Purpose |
